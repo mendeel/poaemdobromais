@@ -1,0 +1,41 @@
+{
+  "id": "2026-11-28T1702",
+  "from": "2026-11-27T18:17-03:00",
+  "to": "2026-11-28T17:02-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "2175",
+      "nome": "Gianluca Zaffari",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/40d336f16717f96680b6eddddebcc16e.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · São João",
+          "before": "Seg: 11:00 - 22:00\nSex: 11:00 - 22:00\nSáb: 11:00 - 22:00",
+          "after": "Seg: 15:00 - 22:00\nSex: 11:00 - 18:00\nSáb: 18:01 - 22:00"
+        },
+        {
+          "field": "horario",
+          "label": "Horário · Moinhos de Vento",
+          "before": "Seg: 11:00 - 22:00\nSex: 11:00 - 22:00\nSáb: 11:00 - 22:00",
+          "after": "Seg: 15:00 - 22:00\nSex: 11:00 - 18:00\nSáb: 18:01 - 22:00"
+        }
+      ]
+    },
+    {
+      "id": "1899",
+      "nome": "TANGA Tacos y Más",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_8a637e4a91cf44c279b699812428a4db.png",
+      "changes": [
+        {
+          "field": "regra",
+          "label": "Regra",
+          "before": "- O desconto é sempre sobre a segunda sequência de nachos, tacos e quesadillas livre igual ou de menor valor.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem.",
+          "after": "- O desconto é sempre sobre a segunda sequência de nachos, tacos e quesadillas igual ou de menor valor.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem."
+        }
+      ]
+    }
+  ]
+}
