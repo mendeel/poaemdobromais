@@ -1,0 +1,59 @@
+{
+  "id": "2026-11-29T0427",
+  "from": "2026-11-28T17:02-03:00",
+  "to": "2026-11-29T04:27-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "2175",
+      "nome": "Gianluca Zaffari",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/40d336f16717f96680b6eddddebcc16e.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Navegantes",
+          "before": "Seg: 12:00 - 18:00\nSáb: 12:00 - 18:00",
+          "after": "Seg: 15:00 - 22:00\nSáb: 18:00 - 22:00"
+        },
+        {
+          "field": "horario",
+          "label": "Horário · Bom Fim",
+          "before": "Seg: 11:00 - 22:00\nTer: 11:00 - 22:00\nQua: 11:00 - 22:00\nQui: 11:00 - 22:00\nSex: 11:00 - 22:00\nSáb: 11:00 - 22:00",
+          "after": "Seg: 15:00 - 22:00\nTer: 18:01 - 22:00\nQua: 18:01 - 22:00\nQui: 18:01 - 22:00\nSex: 11:00 - 18:00\nSáb: 18:01 - 22:00"
+        },
+        {
+          "field": "horario",
+          "label": "Horário · Cristal",
+          "before": "Seg: 11:00 - 22:00\nTer: 11:00 - 22:00\nQua: 11:00 - 22:00\nQui: 11:00 - 22:00\nSex: 11:00 - 22:00\nSáb: 11:00 - 22:00",
+          "after": "Seg: 15:00 - 22:00\nTer: 18:01 - 22:00\nQua: 18:01 - 22:00\nQui: 18:01 - 22:00\nSex: 11:00 - 18:00\nSáb: 18:01 - 22:00"
+        },
+        {
+          "field": "horario",
+          "label": "Horário · Tristeza",
+          "before": "Seg: 11:00 - 20:00\nSex: 11:00 - 20:00\nSáb: 11:00 - 20:00",
+          "after": "Seg: 15:00 - 22:00\nSex: 11:00 - 18:00\nSáb: 18:00 - 22:00"
+        },
+        {
+          "field": "horario",
+          "label": "Horário · Jardim Europa",
+          "before": "Seg: 11:00 - 22:00\nSex: 11:00 - 22:00",
+          "after": "Seg: 15:00 - 22:00\nSex: 11:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "2044",
+      "nome": "Lê Bru Confeitaria Saudável",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_930cd482b640eb9f7cd2bbb1579581e2.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Higienópolis",
+          "before": "Sáb: 10:00 - 18:00",
+          "after": "Sáb: Fechado"
+        }
+      ]
+    }
+  ]
+}
