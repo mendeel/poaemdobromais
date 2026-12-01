@@ -98,7 +98,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1869",
     "endereco_id": "17267",
@@ -482,7 +482,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1789",
     "endereco_id": "16516",
@@ -557,7 +557,7 @@
     "aberto": null,
     "favorito": 0,
     "id": "1838",
-    "endereco_id": "22068",
+    "endereco_id": "27359",
     "descricao": "um Sando katsu, chicken ou veggie + porção de fritas",
     "tipo": "C",
     "site": null,
@@ -650,7 +650,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1659",
     "endereco_id": "12329",
@@ -1082,7 +1082,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1660",
     "endereco_id": "25722",
@@ -1250,7 +1250,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1645",
     "endereco_id": "16127",
@@ -1706,7 +1706,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1688",
     "endereco_id": "16921",
@@ -2090,7 +2090,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1718",
     "endereco_id": "24903",
@@ -2306,7 +2306,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1772",
     "endereco_id": "15235",
@@ -2786,7 +2786,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2041",
     "endereco_id": "14791",
@@ -2858,7 +2858,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2045",
     "endereco_id": "22895",
@@ -3290,7 +3290,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1724",
     "endereco_id": "15107",
@@ -3842,7 +3842,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1745",
     "endereco_id": "22125",
@@ -3890,7 +3890,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1736",
     "endereco_id": "15084",
@@ -4370,7 +4370,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1791",
     "endereco_id": "22131",
@@ -4394,7 +4394,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1782",
     "endereco_id": "3353",
@@ -4802,7 +4802,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1802",
     "endereco_id": "22140",
@@ -4850,7 +4850,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1806",
     "endereco_id": "26758",
@@ -4874,7 +4874,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1808",
     "endereco_id": "15197",
@@ -6074,7 +6074,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1895",
     "endereco_id": "15863",
@@ -6338,7 +6338,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2014",
     "endereco_id": "16541",
@@ -6362,7 +6362,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2017",
     "endereco_id": "15234",
@@ -6410,7 +6410,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2022",
     "endereco_id": "15987",
@@ -6554,7 +6554,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1899",
     "endereco_id": "22063",
@@ -6650,7 +6650,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1805",
     "endereco_id": "25317",
@@ -6962,7 +6962,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1906",
     "endereco_id": "16102",

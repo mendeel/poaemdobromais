@@ -1,0 +1,22 @@
+{
+  "id": "2026-11-30T2303",
+  "from": "2026-11-29T04:27-03:00",
+  "to": "2026-11-30T23:03-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1838",
+      "nome": "Sando",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/62dce10725d9fa8328dcc2d87d44544f.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Independência",
+          "before": "Seg: Fechado",
+          "after": "Seg: 11:30 - 21:30"
+        }
+      ]
+    }
+  ]
+}
