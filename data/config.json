@@ -63,14 +63,6 @@
       "destaque": false
     },
     {
-      "id": "24",
-      "nome": "Iguatemi Shopping",
-      "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/16971384392_73e0caa51c490637c7e808af29afd601.svg",
-      "novo_icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/ICONE_16971384392_e2b45e991cd47bfc5d859a19e033546e.png",
-      "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_7a242c20845a2141a8e0f0be7f75b414.png",
-      "destaque": false
-    },
-    {
       "id": "6",
       "nome": "Petisco de bar",
       "icone": "https://cdn.brasilemdobro.com.br/fortal/subCategoria/CATEGORIA_16977483092_d8641ea81a1ce95c719d9aed2553f7a0.svg",
@@ -84,22 +76,6 @@
       "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/16956060562_5346aca9e36d28dcaf8eac13cfc4890a.svg",
       "novo_icone": null,
       "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_4005db55e6ae0905d36641d7f1c06a03.png",
-      "destaque": false
-    },
-    {
-      "id": "25",
-      "nome": "Barra Sul Shopping",
-      "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/16971387152_a37b97e00e85c4e631916291dfd11a26.svg",
-      "novo_icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/ICONE_16971387152_d804fa65e50a4a6b695c3c09e2d1a11d.png",
-      "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_7a242c20845a2141a8e0f0be7f75b414.png",
-      "destaque": false
-    },
-    {
-      "id": "26",
-      "nome": "Pontal Shopping",
-      "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/16972226542_d059ee43b6be2617f6d89fc25d49d098.svg",
-      "novo_icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/ICONE_16972226542_50a3b72a10ba0900b53355c6d502145a.png",
-      "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_7a242c20845a2141a8e0f0be7f75b414.png",
       "destaque": false
     },
     {
@@ -279,18 +255,42 @@
       "destaque": false
     },
     {
-      "id": "44",
-      "nome": "Shopping Praia de Belas",
-      "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/SUB_CATEGORIA_1762951707UTCC2025111212027_384_d36d49cba6ba8594fe5aaceb753bd753.svg",
-      "novo_icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/ICONE_SUB_CATEGORIA_1762951707UTCC2025111212027_384_640c71ed8000b7235c09866dcbf9efda.png",
-      "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_7a242c20845a2141a8e0f0be7f75b414.png",
-      "destaque": false
-    },
-    {
       "id": "46",
       "nome": "5ª Avenida Center",
       "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/SUB_CATEGORIA_1763381883UTCC2025111712003_384_a3fe6783e12cb8ff45b1f1dbee3dd72f.svg",
       "novo_icone": null,
+      "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_7a242c20845a2141a8e0f0be7f75b414.png",
+      "destaque": false
+    },
+    {
+      "id": "25",
+      "nome": "Barra Sul Shopping",
+      "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/16971387152_a37b97e00e85c4e631916291dfd11a26.svg",
+      "novo_icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/ICONE_16971387152_d804fa65e50a4a6b695c3c09e2d1a11d.png",
+      "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_7a242c20845a2141a8e0f0be7f75b414.png",
+      "destaque": false
+    },
+    {
+      "id": "24",
+      "nome": "Iguatemi Shopping",
+      "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/16971384392_73e0caa51c490637c7e808af29afd601.svg",
+      "novo_icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/ICONE_16971384392_e2b45e991cd47bfc5d859a19e033546e.png",
+      "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_7a242c20845a2141a8e0f0be7f75b414.png",
+      "destaque": false
+    },
+    {
+      "id": "26",
+      "nome": "Pontal Shopping",
+      "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/16972226542_d059ee43b6be2617f6d89fc25d49d098.svg",
+      "novo_icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/ICONE_16972226542_50a3b72a10ba0900b53355c6d502145a.png",
+      "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_7a242c20845a2141a8e0f0be7f75b414.png",
+      "destaque": false
+    },
+    {
+      "id": "44",
+      "nome": "Shopping Praia de Belas",
+      "icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/SUB_CATEGORIA_1762951707UTCC2025111212027_384_d36d49cba6ba8594fe5aaceb753bd753.svg",
+      "novo_icone": "https://cdn.brasilemdobro.com.br/poa/subCategoria/ICONE_SUB_CATEGORIA_1762951707UTCC2025111212027_384_640c71ed8000b7235c09866dcbf9efda.png",
       "icone_media": "https://cdn.brasilemdobro.com.br/brasil/media/MEDIA_7a242c20845a2141a8e0f0be7f75b414.png",
       "destaque": false
     },

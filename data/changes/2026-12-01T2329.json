@@ -1,0 +1,535 @@
+{
+  "id": "2026-12-01T2329",
+  "from": "2026-11-30T23:03-03:00",
+  "to": "2026-12-01T23:29-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1878",
+      "nome": "4Beer",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_7e03f503f257c00e49abff2821bcebb4.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773423566UTCC2026031317026_384_7049cb8598439a3de8ca1eb871c6fffa.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773423566UTCC2026031317026_384_3491aa01c3479e5085518843deb4ed19.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1797",
+      "nome": "Banca 43 Ipanema",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_ce3ca7eedcd8011e046509d1ddcecce8.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773356451UTCC2026031223051_378_03f7c4e145b13380261d0f84ac78352a.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773356451UTCC2026031223051_378_789772d61c74b7403e42f6bd6db34698.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2176",
+      "nome": "Bar Spoiler",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/5e8f0d00a8599b83362fc0ca809d823e.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1774890485UTCC2026033017005_384_37a8284f65096e476382f0dc2b0c30d8.png",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1774890485UTCC2026033017005_384_632b336621e273b115c1623040c40437.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1799",
+      "nome": "Bierkeller",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_891f72be9eb00d7ca2bd1a110e644ed8.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773356615UTCC2026031223035_384_fc628c367a7e825abb9192edee92bd8c.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773356615UTCC2026031223035_384_15d102780962a7f42b654819e3d6d2f8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1880",
+      "nome": "Brita Bar",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_584f5ce67f35f011b690e1240c9cf24d.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773423852UTCC2026031317012_384_cc91c56bc6296fdefdcdbd5c7f56c404.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773423852UTCC2026031317012_384_083a2b018fdb22ee48ad64268546f5b4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1688",
+      "nome": "Chica Maria Cocina y Bar",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_241ef712aa8aa01d3f4bd10eddee1822.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773089580UTCC2026030920000_384_8bd89e70fb2dc759a432b3fb63a160c4.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773089580UTCC2026030920000_384_bb9ce487c2ddc3d7fe00643a26e66d5d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1810",
+      "nome": "Delta Brick",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_45633041ea66ca07157c66f4ed221786.png",
+      "changes": [
+        {
+          "field": "sub_categoria",
+          "label": "Categorias",
+          "before": "Opção vegetariana, Petisco de bar, Restaurante",
+          "after": "Hamburgueria, Opção vegetariana, Petisco de bar, Restaurante"
+        },
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773357596UTCC2026031223056_384_60ed3da86b706f09282c6346a3317118.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773357596UTCC2026031223056_384_d9ee7086e6b1c01578fa8e6511355173.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1897",
+      "nome": "Don Francesco Pastelaria",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/d3cc1608b170741437de71eb7ae28b18.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773427806UTCC2026031318006_384_09dc2794dec77f39766d24c381436d61.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773427806UTCC2026031318006_384_3e6bb8c6fca378fac75adc99f500ccf5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1854",
+      "nome": "Edu_",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_8e0ab802998c02615c13320e390330cb.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773360813UTCC2026031300033_378_af80ed2620384c3ea5332b5d3db12cef.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773360813UTCC2026031300033_378_f79d035f98abd1d64de55283fc8fd9d3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2039",
+      "nome": "Encouraçado Butikin",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_ad2893624d2dbad3c8b30f5b8dfeaea6.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773636452UTCC2026031604032_384_be857ed8b4c8ca6fb31ccc4cabaf3789.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773636452UTCC2026031604032_384_139409a3a395615b57eddd57191e7e76.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2033",
+      "nome": "Famiglia Facin Casa Nápoles",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_6ac53747337a2b5caf029ae94e95b006.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773635698UTCC2026031604058_384_cc82b24b9007828cebaf23a68e56f318.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773635698UTCC2026031604058_384_330d062c929d299196e32a1ee6f62f82.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1739",
+      "nome": "Garibaldi Bar e Assados",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_f8ded462bf5775bc6166dd89e9fb14e2.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773195522UTCC2026031102042_384_74ace0c9f5a907247d1ec629cb69995c.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773195522UTCC2026031102042_384_fad9debecd20d563bab4ccad78316a6e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1896",
+      "nome": "Ginkgo",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_6d33b5e6a28194d5cb451994c5b4ee5d.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773427715UTCC2026031318035_384_86938a21b34622320369ec11bf78210c.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773427715UTCC2026031318035_384_ecf1ee672471698404f530e4fa27e44b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1901",
+      "nome": "Hora do Pastel",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/0451db3f9621c0c2a9dc4ab42349b5e9.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773430305UTCC2026031319045_384_7d3f9b467a6936ccfd65d83b4870c930.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773430305UTCC2026031319045_384_654481746697284a82f983196ae444ae.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1845",
+      "nome": "Horneria",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/b04931c61ab1a56e5bb0e556e219ed06.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773360348UTCC2026031300048_384_b1a0eeef9f317bea4af81ece1b178d05.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773360348UTCC2026031300048_384_b27895f7fa687649e0ef726c4eb103c0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1732",
+      "nome": "Iaiá Bistrô",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_36a01ab1d8fd7910a0299c124e22daaa.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773193245UTCC2026031101045_384_2b03c591e508762db2a3af149dcba64a.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773193245UTCC2026031101045_384_965a312a74e9f6606189c2eef009a8b0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1720",
+      "nome": "Kioske do Pirata",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_21b27ad85216b3e9e7d01d511c5b6624.png",
+      "changes": [
+        {
+          "field": "sub_categoria",
+          "label": "Categorias",
+          "before": "Restaurante",
+          "after": "Açai, Restaurante"
+        }
+      ]
+    },
+    {
+      "id": "1814",
+      "nome": "Komka",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/b430a551272578cb5473a4dd6a2f2c06.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773358516UTCC2026031223016_384_baaff12679fa42040795ce49f3b288ce.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773358516UTCC2026031223016_384_4b7fb5939fe9e4696073ae5e958004fd.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1690",
+      "nome": "Le Pain & Croissant",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_06f07ea8aee3f4848f48ce13f3b1a043.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773090032UTCC2026030921032_384_77a8b7900cbf2bde6f4cf5cf89705bef.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773090032UTCC2026030921032_384_06083af2205ded6f4312f2c4da0882bf.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1728",
+      "nome": "Loof - Food and Fun",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_0f39e004a3679af7dd380ad7ad8d9d2b.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773187065UTCC2026031023045_384_cb87f145fe30fbda6d9425796acd4c77.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773187065UTCC2026031023045_384_3c1494dd97b1f6fc7ffe7d284c298595.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2031",
+      "nome": "Los Pibes",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_bee91fc6c397650ee3afb69c6615573d.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773635350UTCC2026031604010_384_dd498df1a76736ec3139cf57462f0622.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773635350UTCC2026031604010_384_24cbaa23d054dcd6a14d175b766255f5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1788",
+      "nome": "Mato Bar",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_222aa0a681f0c7db6a95470280351652.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773356055UTCC2026031222015_384_59acba41f721707d4be7c53eda3918e6.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773356055UTCC2026031222015_384_ca9fd49fee43d1611448cea650046879.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1751",
+      "nome": "Med Gastro Giardino Mediterrâneo",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_d976881c30a33bffef0f9fa7ce15aca4.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773349865UTCC2026031221005_384_703f47bbd870910c2b78f766cb3530c2.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773349865UTCC2026031221005_384_348961c3ca20ba562e3488ac4c5c8bd0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2029",
+      "nome": "Monte Líbano",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_03d5efb6f7e3ca61aa32666125782fbb.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773634951UTCC2026031604031_384_58fa792a68a028a7b826e4a5cd5af7af.JPG",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773634951UTCC2026031604031_384_ce4aa8afd0c9a356d433b993b915fe06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1875",
+      "nome": "Pipoca de Ipanema Gourmet",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_51c1ac85b95bf2e5af13f2a74f5388c5.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773421751UTCC2026031317011_384_7d2123d45224c72eaf4eca97ee2e777f.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773421751UTCC2026031317011_384_df448ca1f5bd0e47297d93bd90f281fe.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1775",
+      "nome": "Polpa & Café",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_94d4f1f553af647b8b270c609e6b4422.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773355399UTCC2026031222019_378_418cf73ac77ccf7c9e10695acb1b32b7.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773355399UTCC2026031222019_378_d57e488db9871fa0ff0e43cf70b57dc0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2038",
+      "nome": "Ponto Zero Bar e Cozinha",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_337eb5f473addf9d971de2dd7adc1a28.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773636372UTCC2026031604012_384_af26b28898a9e3bff3131235fbe9f747.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773636372UTCC2026031604012_384_14dce33b748bab41cab94bfbf06ec856.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1832",
+      "nome": "Raw Restaurante e Café",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_9e32ae448fa958c69b7e202eb8f7714a.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773359745UTCC2026031223045_384_a02041e754cfaa7788d514e6f05a1524.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773359745UTCC2026031223045_384_d8f97b2cc92b98bcb1ddc8941d5a1e40.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2034",
+      "nome": "Restaurante Origens",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_662f33f0c6a3024cb0c0314671c12b2a.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773635774UTCC2026031604014_384_752363dfe9a6d097a825cdae3ca3a96c.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773635774UTCC2026031604014_384_c151ff25a0a05c84fffb589935e513a4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2018",
+      "nome": "Ryori Sushi",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_2cf0e3a250088c5ec1b8fae92f003275.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773633883UTCC2026031604043_384_b1c331f1b475a529deb22d204bcdbba1.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773633883UTCC2026031604043_384_f43adfdc4de235853abe1fdd3348d6e0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1877",
+      "nome": "Rádio Agulha",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_37b5aa1e885c696995d7f19eb2c49df2.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773422656UTCC2026031317016_384_88d0438d18a5ece98119b018927c0dea.png",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773422656UTCC2026031317016_384_83072d3394c42420aa48024eba1cc2ba.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1771",
+      "nome": "Salvador Carlos Gomes",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_8e7eef78b47394a0c4cdc01a88c23172.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773354702UTCC2026031222042_384_c7f5230b5ed04e21931b84c7f563753b.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773354702UTCC2026031222042_384_47386e4b9530481118fd733ea28e4bc0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1684",
+      "nome": "Sem Culpa",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_b4580b54afb899cef21e87c12770a589.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773087752UTCC2026030920032_384_694eab094abc833f7a876339473e7155.png",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773087752UTCC2026030920032_384_8f44accbbf11f251a4682327b2f5abbe.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1893",
+      "nome": "Shakespeare Casa de Chá & Café",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/eeaa99b605a74925ec8ca67122821104.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773427390UTCC2026031318010_384_d711184cb14aec311698612921c97cde.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773427390UTCC2026031318010_384_298f09064fd12dbe836c62992b2431f4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1663",
+      "nome": "Sushiland",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_a413481ea2eab7c0ff99083db759ea49.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773023259UTCC2026030902039_384_37190856063288cf18a17cb44c1abdbd.png",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773023259UTCC2026030902039_384_feb78420af807ea3c0d129f9980985e4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1899",
+      "nome": "TANGA Tacos y Más",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_8a637e4a91cf44c279b699812428a4db.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773427925UTCC2026031318005_384_75222f9b9d721e9d0a5eacb52ab3198c.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773427925UTCC2026031318005_384_9a4cacfb0947983f90a92a0d8a95f163.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1793",
+      "nome": "Todo Vene",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_a967e47ab0a4b38883b313b4c5d978ff.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773356293UTCC2026031222013_384_d432fc93bbf6d2fb59d35d6283a0c7f8.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773356293UTCC2026031222013_384_747b45081f94cddaae8102b0901e0c1f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2005",
+      "nome": "Uai Why",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_ee763ddcd6543453b58fe37005f2519e.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773632387UTCC2026031603047_384_5a5391c8673776ae511d81fc5528586c.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773632387UTCC2026031603047_384_aa156f100503c3c0ab82c60947158438.jpg"
+        }
+      ]
+    },
+    {
+      "id": "1662",
+      "nome": "Vila Finamor",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_e8ab5f6edbe1eef0a6b5668753f2131a.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773023194UTCC2026030902034_384_f88ce51fd96c1e0444bd03a161adb178.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773023194UTCC2026030902034_384_3f011776b9d5cac3e3bb17f41587ffe5.png"
+        }
+      ]
+    },
+    {
+      "id": "1665",
+      "nome": "Vivenda Portuguesa",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/a0a75c01600641d5c327e8cd104cfd3a.png",
+      "changes": [
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773023406UTCC2026030902006_384_b74c8eb97dee5a43e9a8918a73555af3.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773023406UTCC2026030902006_384_12457f3f674a557acdabe129a5270545.jpg"
+        }
+      ]
+    }
+  ]
+}
