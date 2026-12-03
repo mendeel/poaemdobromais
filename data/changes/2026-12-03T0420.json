@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-03T0420",
+  "from": "2026-12-01T23:29-03:00",
+  "to": "2026-12-03T04:20-03:00",
+  "added": [
+    {
+      "id": "4664",
+      "nome": "Carameli",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_f15d4d07910e1e39650378b10009e245.png",
+      "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1794627800UTCC2026111403020_390_f5a7e8ad57f0d06be875b71c1e379174.jpeg",
+      "descricao": "uma fatia de torta",
+      "beneficio": "ganhe outro igual ou de menor valor.",
+      "bairros": [
+        "Tristeza"
+      ]
+    },
+    {
+      "id": "4643",
+      "nome": "Espaço Leiteria",
+      "logo": null,
+      "image": null,
+      "descricao": "uma fatia de torta selecionada",
+      "beneficio": "ganhe outro igual ou de menor valor.",
+      "bairros": [
+        "Farroupilha"
+      ]
+    },
+    {
+      "id": "4661",
+      "nome": "Gieno Pizzeria",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_dc37db0305278cfbde2eee7df0686a5f.png",
+      "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1794626570UTCC2026111403050_390_64ec22a3490c4193d7bcdd841814b630.jpeg",
+      "descricao": "uma pizza",
+      "beneficio": "ganhe outro igual ou de menor valor.",
+      "bairros": [
+        "Tristeza"
+      ]
+    },
+    {
+      "id": "4663",
+      "nome": "Los Ferreros",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_1d1f2bfdfa2574518696a73da0558eab.png",
+      "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1794627330UTCC2026111403030_390_310a56d94aa07b32931dd3d27ae38ed2.png",
+      "descricao": "um sequência Los Ferreros",
+      "beneficio": "ganhe outro igual.",
+      "bairros": [
+        "Bairro Sarandi"
+      ]
+    },
+    {
+      "id": "4662",
+      "nome": "PIla",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_3aa41a97b70e5be0ae8f9443a76aa048.png",
+      "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1794627123UTCC2026111403003_390_7558d2217204f31c66d84106b45324c9.jpeg",
+      "descricao": "um sanduíche",
+      "beneficio": "ganhe outro igual ou de menor valor.",
+      "bairros": [
+        "Centro Histórico"
+      ]
+    }
+  ],
+  "removed": [],
+  "changed": []
+}
