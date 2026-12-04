@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-04T0455",
+  "from": "2026-12-03T04:20-03:00",
+  "to": "2026-12-04T04:55-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1854",
+      "nome": "Edu_",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_8e0ab802998c02615c13320e390330cb.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Praia de Belas",
+          "before": "Seg: 11:30 - 19:00\nTer: 11:30 - 19:00\nQua: 11:30 - 19:00\nQui: 11:30 - 19:00\nSex: 11:30 - 19:00\nDom: 11:30 - 19:00",
+          "after": "Seg: Fechado\nTer: 16:00 - 23:00\nQua: 16:00 - 23:00\nQui: 16:00 - 23:00\nSex: 16:00 - 23:00\nDom: 11:00 - 22:00"
+        }
+      ]
+    },
+    {
+      "id": "1647",
+      "nome": "Lola CCMQ",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_c59cf01d853a29f32065dc5b62f5a0f9.png",
+      "changes": [
+        {
+          "field": "regra",
+          "label": "Regra",
+          "before": "- O desconto é sempre sobre a segunda entrada ou prato principal selecionado igual ou de menor valor.\n- Válido para Entradas: \n - Pães, Chips e Pastinhas \n - Papas Bravas\n\n- Válido para Pratos Principais: \n - Schnitzel: bife de lombo de porco à milanesa, musseline de batata e salada de repolho, cebola roxo e ervas.\n - Rigatoni Crocante: rigatoni com molho cremoso de queijos e especiarias, farofinha de copa e filezinho de frango empanado e crocante\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem.",
+          "after": "- O desconto é sempre sobre a segunda entrada ou prato principal selecionado igual ou de menor valor.\n- Válido para Entradas: \n - Pães, Chips e Pastinhas \n - Papas Bravas\n\n- Válido para Pratos Principais: \n - Nhoque Pomo Pesto: nhoque de batata, molho de tomate fresquinho, pesto de manjericão, crocante de panko e parmesão\n - Rigatoni Crocante: rigatoni com molho cremoso de queijos e especiarias, farofinha de copa e filezinho de frango empanado e crocante\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem."
+        },
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773020845UTCC2026030901025_384_686a5402c435c82ac5efc8693a84cb81.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773020845UTCC2026030901025_384_ebf89fc465c1cb8f466d8cb089acf5e1.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "4662",
+      "nome": "PIla",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_3aa41a97b70e5be0ae8f9443a76aa048.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Centro Histórico",
+          "before": "Seg: 10:00 - 17:00\nTer: 10:00 - 17:00\nQua: 10:00 - 17:00\nQui: 10:00 - 17:00\nSex: 10:00 - 17:00\nDom: 10:00 - 17:00",
+          "after": "Seg: 11:00 - 17:00\nTer: 11:00 - 17:00\nQua: 11:00 - 17:00\nQui: 11:00 - 17:00\nSex: 11:00 - 17:00\nDom: 11:00 - 17:00"
+        }
+      ]
+    }
+  ]
+}
