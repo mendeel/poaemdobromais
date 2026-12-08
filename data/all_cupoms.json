@@ -408,7 +408,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -588,7 +588,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -888,7 +888,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -982,7 +982,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -1480,7 +1480,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -1984,7 +1984,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -2078,7 +2078,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -2164,7 +2164,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -2276,7 +2276,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -2362,7 +2362,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -3276,7 +3276,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -3368,7 +3368,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -4280,7 +4280,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -4366,7 +4366,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -4770,7 +4770,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -4856,7 +4856,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -4968,7 +4968,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -5054,7 +5054,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -5364,7 +5364,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -5450,7 +5450,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -5760,7 +5760,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -5846,7 +5846,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -5958,7 +5958,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -6044,7 +6044,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -6356,7 +6356,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -6448,7 +6448,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -6562,7 +6562,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [
@@ -6654,7 +6654,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -6768,7 +6768,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -6860,7 +6860,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -6972,7 +6972,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -7058,7 +7058,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -7368,7 +7368,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -7454,7 +7454,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -7568,7 +7568,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -7660,7 +7660,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -8176,7 +8176,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -8262,7 +8262,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -8374,7 +8374,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -8460,7 +8460,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -8572,7 +8572,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -8658,7 +8658,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -10052,7 +10052,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -10138,7 +10138,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -10654,7 +10654,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -10740,7 +10740,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -12046,7 +12046,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -12244,7 +12244,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -12338,7 +12338,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -12424,7 +12424,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -13338,7 +13338,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -13438,7 +13438,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -13538,7 +13538,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -13624,7 +13624,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -13736,7 +13736,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -13822,7 +13822,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -13934,7 +13934,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -14020,7 +14020,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -14132,7 +14132,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -14218,7 +14218,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -14330,7 +14330,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -14416,7 +14416,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -14530,7 +14530,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -14622,7 +14622,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -14734,7 +14734,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -14820,7 +14820,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -14932,7 +14932,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -15018,7 +15018,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -15132,7 +15132,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -15224,7 +15224,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -15336,7 +15336,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -15422,7 +15422,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -15938,7 +15938,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -16030,7 +16030,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -16144,7 +16144,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -16236,7 +16236,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -16556,7 +16556,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -16648,7 +16648,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -16958,7 +16958,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -17044,7 +17044,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -17560,7 +17560,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -17646,7 +17646,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -18154,7 +18154,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -18240,7 +18240,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -19176,7 +19176,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -19270,7 +19270,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -19364,7 +19364,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -19458,7 +19458,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -19552,7 +19552,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -19638,7 +19638,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -19753,7 +19753,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -19850,7 +19850,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -20170,7 +20170,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -20262,7 +20262,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -20376,7 +20376,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -20476,7 +20476,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -20568,7 +20568,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -20682,7 +20682,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -20774,7 +20774,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -21094,7 +21094,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -21186,7 +21186,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -21711,7 +21711,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -21808,7 +21808,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -21922,7 +21922,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -22014,7 +22014,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -22126,7 +22126,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -22212,7 +22212,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -22326,7 +22326,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -22418,7 +22418,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -23346,7 +23346,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -23438,7 +23438,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -23756,7 +23756,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -23842,7 +23842,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -24566,7 +24566,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -24658,7 +24658,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -24968,7 +24968,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -25062,7 +25062,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -25148,7 +25148,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -26280,7 +26280,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -26366,7 +26366,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -26678,7 +26678,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -26770,7 +26770,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -27588,7 +27588,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -27680,7 +27680,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -27795,7 +27795,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -27892,7 +27892,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -28004,7 +28004,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -28098,7 +28098,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -28192,7 +28192,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -28380,7 +28380,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -28474,7 +28474,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -28568,7 +28568,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -28654,7 +28654,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -28964,7 +28964,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -29058,7 +29058,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -29144,7 +29144,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -29256,7 +29256,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -29350,7 +29350,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -29436,7 +29436,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -29748,7 +29748,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -29840,7 +29840,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -29954,7 +29954,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -30046,7 +30046,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -30160,7 +30160,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -30252,7 +30252,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -30570,7 +30570,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -30656,7 +30656,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -30977,7 +30977,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [
@@ -31074,7 +31074,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -31189,7 +31189,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -31286,7 +31286,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -31400,7 +31400,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -31492,7 +31492,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -31898,7 +31898,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -31990,7 +31990,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -32500,7 +32500,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -32592,7 +32592,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -33320,7 +33320,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -33406,7 +33406,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -33924,7 +33924,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -34016,7 +34016,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -34130,7 +34130,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -34222,7 +34222,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -34840,7 +34840,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -34932,7 +34932,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -35344,7 +35344,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -35436,7 +35436,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -35548,7 +35548,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -35634,7 +35634,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -35946,7 +35946,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -36038,7 +36038,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -36548,7 +36548,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -36640,7 +36640,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -36854,7 +36854,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -37256,7 +37256,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -37342,7 +37342,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -37564,8 +37564,8 @@
     "validade": "05/04/2027",
     "instagram": "ursapoa",
     "telefone": null,
-    "lat": -30.0333627,
-    "lng": -51.2145747,
+    "lat": -30.0291962,
+    "lng": -51.208667,
     "plano": "3",
     "extra_id": null,
     "disponivel": 1,
@@ -37580,11 +37580,11 @@
       {
         "lugar_codigo": 2615,
         "lugar_nome": "Ursa",
-        "endereco": "Rua Santo Antônio, Nº 921, Floresta - Porto Alegre / RS",
-        "bairro": "Floresta",
-        "cidade": "Floresta - Porto Alegre / RS",
-        "latitude": -30.0333627,
-        "longitude": -51.2145747,
+        "endereco": "Avenida Independência, Nº 1211 / 37, Galeria Moinhos de Vento, Independência - Porto Alegre / RS",
+        "bairro": "Independência",
+        "cidade": "Independência - Porto Alegre / RS",
+        "latitude": -30.0291962,
+        "longitude": -51.208667,
         "instagram": "ursapoa",
         "horario": {
           "A": {
@@ -37866,7 +37866,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -37960,7 +37960,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -38140,7 +38140,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -38450,7 +38450,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -38544,7 +38544,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -38630,7 +38630,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -38948,7 +38948,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -39034,7 +39034,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -39344,7 +39344,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -39430,7 +39430,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -39750,7 +39750,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -39842,7 +39842,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -40162,7 +40162,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -40254,7 +40254,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -40984,7 +40984,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -41070,7 +41070,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -41182,7 +41182,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -41268,7 +41268,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -41380,7 +41380,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -41466,7 +41466,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -41786,7 +41786,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -41878,7 +41878,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -41993,7 +41993,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -42090,7 +42090,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -42410,7 +42410,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -42502,7 +42502,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -43226,7 +43226,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -43318,7 +43318,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -43432,7 +43432,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -43524,7 +43524,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -43834,7 +43834,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -43920,7 +43920,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -44032,7 +44032,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -44118,7 +44118,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -44230,7 +44230,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -44316,7 +44316,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -45826,7 +45826,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -45918,7 +45918,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -46032,7 +46032,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -46124,7 +46124,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -46434,7 +46434,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -46520,7 +46520,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -46634,7 +46634,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -46726,7 +46726,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -47047,7 +47047,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -47144,7 +47144,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -47470,7 +47470,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -47562,7 +47562,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -48766,7 +48766,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -48852,7 +48852,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -49172,7 +49172,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -49264,7 +49264,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -49582,7 +49582,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -49676,7 +49676,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -49770,7 +49770,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -49856,7 +49856,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -51592,7 +51592,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -51686,7 +51686,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -51780,7 +51780,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -51866,7 +51866,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -52382,7 +52382,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -52468,7 +52468,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -52580,7 +52580,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -52674,7 +52674,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -52766,7 +52766,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -52880,7 +52880,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -52972,7 +52972,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -53282,7 +53282,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -53376,7 +53376,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -53470,7 +53470,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -53564,7 +53564,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -53658,7 +53658,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -53744,7 +53744,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -53856,7 +53856,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -53942,7 +53942,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -54054,7 +54054,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -54140,7 +54140,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -54255,7 +54255,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -54360,7 +54360,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -54446,7 +54446,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -54558,7 +54558,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -54644,7 +54644,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -54758,7 +54758,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -54850,7 +54850,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -54964,7 +54964,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -55064,7 +55064,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -55164,7 +55164,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -55264,7 +55264,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -55364,7 +55364,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -55464,7 +55464,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -55550,7 +55550,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -55665,7 +55665,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -55875,7 +55875,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -55980,7 +55980,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -56085,7 +56085,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -56190,7 +56190,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -56295,7 +56295,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -56392,7 +56392,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -57090,7 +57090,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -57182,7 +57182,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -57692,7 +57692,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -57784,7 +57784,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -57896,7 +57896,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -57982,7 +57982,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -58498,7 +58498,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -58592,7 +58592,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -58686,7 +58686,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -58874,7 +58874,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -58968,7 +58968,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -59062,7 +59062,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -59148,7 +59148,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -59458,7 +59458,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -59638,7 +59638,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -59959,7 +59959,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -60056,7 +60056,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -60680,7 +60680,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -60774,7 +60774,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -60860,7 +60860,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -60972,7 +60972,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -61066,7 +61066,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -61160,7 +61160,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -61254,7 +61254,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -61448,7 +61448,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -61534,7 +61534,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -61844,7 +61844,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -61930,7 +61930,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -62045,7 +62045,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -62142,7 +62142,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -62257,7 +62257,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -62354,7 +62354,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -62468,7 +62468,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -62560,7 +62560,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -62672,7 +62672,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -62758,7 +62758,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -62870,7 +62870,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -62956,7 +62956,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -63070,7 +63070,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -63162,7 +63162,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -63274,7 +63274,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -63360,7 +63360,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -64186,7 +64186,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -64278,7 +64278,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -64390,7 +64390,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -64476,7 +64476,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -64590,7 +64590,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -64782,7 +64782,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -65092,7 +65092,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -65178,7 +65178,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -65490,7 +65490,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -65582,7 +65582,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -65694,7 +65694,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -65780,7 +65780,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -65894,7 +65894,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -65986,7 +65986,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -66306,7 +66306,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -66398,7 +66398,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -66510,7 +66510,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -66596,7 +66596,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -66710,7 +66710,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -66810,7 +66810,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -66910,7 +66910,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -66996,7 +66996,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -67110,7 +67110,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -67210,7 +67210,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -67302,7 +67302,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -67416,7 +67416,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -67508,7 +67508,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -67622,7 +67622,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -67714,7 +67714,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -68034,7 +68034,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -68126,7 +68126,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -68856,7 +68856,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -68948,7 +68948,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -69060,7 +69060,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "J",
         "notWorking": false,
         "caracteristicas": [],
@@ -69146,7 +69146,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -69260,7 +69260,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -69352,7 +69352,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -69672,7 +69672,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [
@@ -69764,7 +69764,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -70692,7 +70692,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -70778,7 +70778,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   },
   {
@@ -71294,7 +71294,7 @@
             }
           }
         },
-        "aberto": true,
+        "aberto": false,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -71380,7 +71380,7 @@
         }
       }
     },
-    "aberto": true,
+    "aberto": false,
     "online": "N"
   },
   {
@@ -71698,7 +71698,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -71792,7 +71792,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -71886,7 +71886,7 @@
             }
           }
         },
-        "aberto": false,
+        "aberto": true,
         "period_default": "A",
         "notWorking": false,
         "caracteristicas": [],
@@ -71972,7 +71972,7 @@
         }
       }
     },
-    "aberto": false,
+    "aberto": true,
     "online": "N"
   }
 ]

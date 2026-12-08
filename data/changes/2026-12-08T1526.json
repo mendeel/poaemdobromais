@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-08T1526",
+  "from": "2026-12-07T22:59-03:00",
+  "to": "2026-12-08T15:26-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1686",
+      "nome": "Ursa",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_8057f77e6ed0c859817343d25e131344.png",
+      "changes": [
+        {
+          "field": "endereco",
+          "label": "Endereço · Independência",
+          "before": "Rua Santo Antônio, Nº 921, Floresta - Porto Alegre / RS",
+          "after": "Avenida Independência, Nº 1211 / 37, Galeria Moinhos de Vento, Independência - Porto Alegre / RS"
+        }
+      ]
+    }
+  ]
+}
