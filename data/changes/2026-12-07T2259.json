@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-07T2259",
+  "from": "2026-12-05T17:29-03:00",
+  "to": "2026-12-07T22:59-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1832",
+      "nome": "Raw Restaurante e Café",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_9e32ae448fa958c69b7e202eb8f7714a.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Moinhos de Vento",
+          "before": "Seg: 08:30 - 16:30\nTer: 08:30 - 16:30\nQua: 08:30 - 16:30\nQui: 08:30 - 16:30\nSex: 08:30 - 16:30",
+          "after": "Seg: 09:00 - 17:30\nTer: 09:00 - 17:30\nQua: 09:00 - 17:30\nQui: 09:00 - 17:30\nSex: 09:00 - 17:30"
+        }
+      ]
+    }
+  ]
+}
