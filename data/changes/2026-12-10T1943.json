@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-10T1943",
+  "from": "2026-12-08T15:26-03:00",
+  "to": "2026-12-10T19:43-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1883",
+      "nome": "Milky Moo",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/133cdfe439e714da7075aced304ae0a8.png",
+      "changes": [
+        {
+          "field": "descricao",
+          "label": "Prato",
+          "before": "um 'milkyshake queridinho' de 700ml ou Café ou Affogato ou Chocolate quente (ver regras)",
+          "after": "um 'milkyshake queridinho' de 700ml"
+        },
+        {
+          "field": "regra",
+          "label": "Regra",
+          "before": "- O desconto é sempre sobre o segundo 'milkyshake queridinho' de 700ml ou Café ou Affogato ou Chocolate quente igual ou de menor valor.\n- Milkshake Queridinho é válido nas unidades: Barra Shopping, Pontal Shopping, Iguatemi.\n- Café ou Affogato ou Chocolate quente é válido nas unidades: Gramado e Moinhos Shopping.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem.",
+          "after": "- O desconto é sempre sobre o segundo 'milkyshake queridinho' de 700ml igual ou de menor valor.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem."
+        }
+      ]
+    },
+    {
+      "id": "1834",
+      "nome": "Naples Pizza",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_6ca9913cec29de669e939e73465de4e4.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Tristeza",
+          "before": "Sex: 18:30 - 22:30\nSáb: Fechado\nDom: 18:30 - 22:30",
+          "after": "Sex: Fechado\nSáb: 18:30 - 22:30\nDom: Fechado"
+        }
+      ]
+    }
+  ]
+}
