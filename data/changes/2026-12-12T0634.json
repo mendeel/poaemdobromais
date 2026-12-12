@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-12T0634",
+  "from": "2026-12-10T19:43-03:00",
+  "to": "2026-12-12T06:34-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "4663",
+      "nome": "Los Ferreros",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_1d1f2bfdfa2574518696a73da0558eab.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Bairro Sarandi",
+          "before": "Ter: 17:00 - 00:00\nDom: Fechado",
+          "after": "Ter: Fechado\nDom: 11:30 - 15:00"
+        }
+      ]
+    }
+  ]
+}
