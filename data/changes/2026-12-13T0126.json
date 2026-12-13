@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-13T0126",
+  "from": "2026-12-12T06:34-03:00",
+  "to": "2026-12-13T01:26-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1721",
+      "nome": "Bella Café e Bistro",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_f82d7c77aefdf2f5fe780021445c2077.png",
+      "changes": [
+        {
+          "field": "descricao",
+          "label": "Prato",
+          "before": "um creme no pão",
+          "after": "medialuna de presunto e queijo"
+        },
+        {
+          "field": "regra",
+          "label": "Regra",
+          "before": "- O desconto é sempre sobre o segundo creme no pão igual.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem.",
+          "after": "- O desconto é sempre sobre a segunda medialuna de presunto e queijo igual.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem."
+        },
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773183729UTCC2026031023009_384_b711f691a4c573ee81d977147d1f5bc0.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773183729UTCC2026031023009_384_3035d408c6810afa4a2794f7a8c91825.jpeg"
+        }
+      ]
+    }
+  ]
+}
