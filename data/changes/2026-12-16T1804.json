@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-16T1804",
+  "from": "2026-12-13T01:26-03:00",
+  "to": "2026-12-16T18:04-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1748",
+      "nome": "Du Nordeste",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_f76d695ab0bf834051ee8213d2bf067e.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · São Geraldo",
+          "before": "Seg: 09:00 - 16:00\nTer: 09:00 - 16:00\nQua: 09:00 - 16:00\nQui: 09:00 - 16:00\nSex: 09:00 - 16:00\nSáb: 09:00 - 16:00",
+          "after": "Seg: 09:00 - 17:20\nTer: 09:00 - 17:20\nQua: 09:00 - 17:20\nQui: 09:00 - 17:20\nSex: 09:00 - 17:20\nSáb: 09:00 - 17:20"
+        }
+      ]
+    }
+  ]
+}
