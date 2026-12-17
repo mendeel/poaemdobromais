@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17T0252",
+  "from": "2026-12-16T18:04-03:00",
+  "to": "2026-12-17T02:52-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1710",
+      "nome": "Restaurante Hotel Intercity Aeroporto",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_2d72674b27ad845b074c52f82b8857b6.png",
+      "changes": [
+        {
+          "field": "descricao",
+          "label": "Prato",
+          "before": "um prato no buffet de almoço ou risoto de rúcula com tomate seco (ver regras)",
+          "after": "um risoto de rúcula com tomate seco (ver regras)"
+        },
+        {
+          "field": "regra",
+          "label": "Regra",
+          "before": "- O desconto é sempre sobre o segundo prato no buffet de almoço ou prato selecionado igual ou de menor valor.\n- Válido para o prato: risoto de rúcula com tomate seco (11h às 15h).\n- Válido para Buffet de Almoço de Segunda-feira à Sexta-feira (12h às 14h).\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem.",
+          "after": "- O desconto é sempre sobre o segundo prato no buffet de almoço ou prato selecionado igual ou de menor valor.\n- Válido para o prato: risoto de rúcula com tomate seco (11h às 15h).\n\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem."
+        }
+      ]
+    }
+  ]
+}
