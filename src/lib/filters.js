@@ -24,12 +24,13 @@ export function applyFilters(cupoms, f, { favorites, visited, newIds, ratings = 
       `${c.nome} ${c.descricao}`.toLowerCase().includes(q),
     );
   }
-  if (f.subcats.size) {
+  if (f.subcats.size || f.excludedSubcats.size) {
     list = list.filter((c) => {
       const cs = c.sub_categoria
-        ? c.sub_categoria.split(', ').map((s) => s.trim())
+        ? c.sub_categoria.split(',').map((s) => s.trim())
         : [];
-      return cs.some((s) => f.subcats.has(s));
+      if (cs.some((s) => f.excludedSubcats.has(s))) return false;
+      return !f.subcats.size || cs.some((s) => f.subcats.has(s));
     });
   }
   if (f.bairros.size) {

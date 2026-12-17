@@ -4,6 +4,7 @@ function initialState() {
   return {
     search: '',
     subcats: new Set(),
+    excludedSubcats: new Set(),
     bairros: new Set(),
     caracts: new Set(),
     abertoAgora: false,
@@ -34,6 +35,15 @@ function reducer(state, action) {
       return { ...state, [action.key]: action.value };
     case 'toggleSet':
       return { ...state, [action.key]: toggleSet(state[action.key], action.value) };
+    case 'toggleSubcat': {
+      const key = action.exclude ? 'excludedSubcats' : 'subcats';
+      const other = action.exclude ? 'subcats' : 'excludedSubcats';
+      const remaining = new Set(state[other]);
+      remaining.delete(action.value);
+      return { ...state, [key]: toggleSet(state[key], action.value), [other]: remaining };
+    }
+    case 'clearSubcats':
+      return { ...state, subcats: new Set(), excludedSubcats: new Set() };
     case 'preset':
       // toggle membership; presets and custom time are mutually exclusive
       return {

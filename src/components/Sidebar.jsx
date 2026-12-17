@@ -12,7 +12,6 @@ import {
   Trash2,
   UtensilsCrossed,
   X,
-  ArrowLeft,
   Sparkles,
   Heart,
   CircleCheck,
@@ -50,12 +49,13 @@ export default function Sidebar({
     filters.customTime !== null ||
     filters.search ||
     filters.subcats.size ||
+    filters.excludedSubcats.size ||
     filters.bairros.size ||
     filters.caracts.size
   );
 
   return (
-    <div className="flex h-full touch-pan-y flex-col gap-[18px] overflow-y-auto overflow-x-hidden overscroll-contain scroll-thin bg-surface px-4 pb-4">
+    <div className="flex h-full touch-pan-y flex-col gap-[18px] overflow-y-auto overflow-x-hidden overscroll-contain scroll-thin bg-surface px-4 pb-24 md:pb-4">
       {/* brand — sticky so the close button stays visible while filters scroll */}
       <div className="header-bar sticky top-0 z-10 -mx-4 flex shrink-0 items-center gap-2.5 border-b border-brd bg-surface px-4">
         <span className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-[9px] bg-gradient-to-br from-primary to-[#f87171] text-white">
@@ -256,12 +256,17 @@ export default function Sidebar({
       <FilterSection
         icon={LayoutGrid}
         label="Subcategoria"
-        onClear={filters.subcats.size ? () => set('subcats', new Set()) : undefined}
+        onClear={
+          filters.subcats.size || filters.excludedSubcats.size
+            ? () => dispatch({ type: 'clearSubcats' })
+            : undefined
+        }
       >
         <CheckList
           items={subcatOptions}
           selected={filters.subcats}
-          onToggle={(v) => toggleIn('subcats', v)}
+          excluded={filters.excludedSubcats}
+          onToggle={(value, exclude) => dispatch({ type: 'toggleSubcat', value, exclude })}
           searchable
         />
       </FilterSection>
@@ -305,9 +310,12 @@ export default function Sidebar({
         <button
           type="button"
           onClick={onClose}
-          className="sticky bottom-[max(1rem,env(safe-area-inset-bottom))] z-10 mx-auto flex min-h-[48px] items-center justify-center gap-2 self-center rounded-full bg-primary px-6 text-[0.92rem] font-semibold text-white shadow-[0_6px_20px_rgba(0,0,0,.25)] md:hidden"
+          disabled={resultCount === 0}
+          className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] left-1/2 z-20 flex min-h-[48px] -translate-x-1/2 items-center justify-center rounded-full bg-primary px-6 text-[0.92rem] font-semibold text-white shadow-[0_6px_20px_rgba(0,0,0,.25)] disabled:cursor-not-allowed disabled:opacity-50 md:hidden"
         >
-          <ArrowLeft className="h-4 w-4" /> Voltar para lista ({resultCount})
+          {resultCount === 0
+            ? 'Nenhum resultado'
+            : `Ver ${resultCount} ${resultCount === 1 ? 'resultado' : 'resultados'}`}
         </button>
       )}
     </div>

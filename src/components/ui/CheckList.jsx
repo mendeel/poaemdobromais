@@ -4,7 +4,7 @@ import { Search } from 'lucide-react';
 // Scrollable multi-checkbox list. `items` is an array of strings; `selected`
 // is a Set; `onToggle(value)` flips one. When `searchable`, a filter box
 // narrows the visible options (selected ones still apply even if filtered out).
-export default function CheckList({ items, selected, onToggle, searchable }) {
+export default function CheckList({ items, selected, excluded, onToggle, searchable }) {
   const [q, setQ] = useState('');
 
   const shown = useMemo(() => {
@@ -34,18 +34,30 @@ export default function CheckList({ items, selected, onToggle, searchable }) {
           </span>
         ) : (
           shown.map((name) => (
-            <label
-              key={name}
-              className="flex min-h-[32px] cursor-pointer items-center gap-2.5 rounded-md px-1.5 py-1 text-[0.86rem] transition-colors hover:bg-bg"
-            >
-              <input
-                type="checkbox"
-                className="h-[15px] w-[15px] shrink-0 cursor-pointer accent-primary"
-                checked={selected.has(name)}
-                onChange={() => onToggle(name)}
-              />
-              <span>{name}</span>
-            </label>
+            <div key={name} className="flex items-center">
+              <label
+                className="flex min-h-[32px] flex-1 cursor-pointer items-center gap-2.5 rounded-md px-1.5 py-1 text-[0.86rem] transition-colors hover:bg-bg"
+              >
+                <input
+                  type="checkbox"
+                  className="h-[15px] w-[15px] shrink-0 cursor-pointer accent-primary"
+                  checked={selected.has(name)}
+                  onChange={() => onToggle(name)}
+                />
+                <span className={excluded?.has(name) ? 'text-fg-muted line-through' : undefined}>{name}</span>
+              </label>
+              {excluded && (
+                <button
+                  type="button"
+                  aria-label={excluded.has(name) ? `Desfazer exclusão de ${name}` : `Excluir ${name}`}
+                  aria-pressed={excluded.has(name)}
+                  onClick={() => onToggle(name, true)}
+                  className="min-h-8 rounded-md px-2 text-xs text-fg-muted hover:bg-bg aria-pressed:bg-red-100 aria-pressed:text-red-800"
+                >
+                  {excluded.has(name) ? 'Desfazer' : 'Excluir'}
+                </button>
+              )}
+            </div>
           ))
         )}
       </div>

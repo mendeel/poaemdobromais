@@ -165,6 +165,7 @@ export default function App() {
       JSON.stringify({
         s: filters.search,
         sc: [...filters.subcats],
+        excluded: [...filters.excludedSubcats],
         b: [...filters.bairros],
         ca: [...filters.caracts],
         a: filters.abertoAgora,

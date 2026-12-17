@@ -4,6 +4,7 @@ import { applyFilters } from './filters.js';
 const base = {
   search: '',
   subcats: new Set(),
+  excludedSubcats: new Set(),
   bairros: new Set(),
   caracts: new Set(),
   abertoAgora: false,
@@ -19,9 +20,9 @@ const base = {
   userLng: null,
 };
 const cupoms = [
-  { id: '1', nome: 'Alfa' },
-  { id: '2', nome: 'Beta' },
-  { id: '3', nome: 'Gama' },
+  { id: '1', nome: 'Alfa', sub_categoria: 'Pizza, Buffet' },
+  { id: '2', nome: 'Beta', sub_categoria: 'Pizza' },
+  { id: '3', nome: 'Gama', sub_categoria: 'Buffet' },
   { id: '4', nome: 'Delta' },
 ];
 const agg = (x, n) => ({ n, atendimento: x, comida: x, ambiente: x });
@@ -33,6 +34,12 @@ const ctx = {
   now: { day: 1, minutes: 600 },
 };
 const ids = (f) => applyFilters(cupoms, { ...base, ...f }, ctx).map((c) => c.id);
+
+const subcats = new Set(['Pizza']);
+const excludedSubcats = new Set(['Buffet']);
+assert.deepEqual(ids({ subcats }), ['1', '2']);
+assert.deepEqual(ids({ excludedSubcats }), ['2', '4']);
+assert.deepEqual(ids({ subcats, excludedSubcats }), ['2']);
 
 assert.deepEqual(ids({}), ['1', '2', '4', '3']);
 assert.deepEqual(ids({ visitado: true }), ['2', '4']);
