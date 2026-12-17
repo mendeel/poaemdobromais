@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-17T1904",
+  "from": "2026-12-17T02:52-03:00",
+  "to": "2026-12-17T19:04-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1630",
+      "nome": "La Chiviteria Restaurante",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/7a8274c7dab7e1c298325d9fa16f53ab.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Vila Ipiranga",
+          "before": "Seg: 17:00 - 23:00\nTer: 17:00 - 23:00\nQua: 17:00 - 23:00\nQui: 17:00 - 23:00\nSex: 12:00 - 23:00\nSáb: 12:00 - 23:00\nDom: 12:00 - 23:00",
+          "after": "Seg: 17:30 - 22:00\nTer: 17:30 - 22:00\nQua: 17:30 - 22:00\nQui: 17:30 - 22:00\nSex: 12:00 - 16:30, 18:40 - 22:00\nSáb: 12:00 - 16:30, 18:40 - 22:00\nDom: 12:00 - 16:30, 18:40 - 22:00"
+        }
+      ]
+    }
+  ]
+}
