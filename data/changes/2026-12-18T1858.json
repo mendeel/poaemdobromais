@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-18T1858",
+  "from": "2026-12-17T19:04-03:00",
+  "to": "2026-12-18T18:58-03:00",
+  "added": [],
+  "removed": [
+    {
+      "id": "1850",
+      "nome": "É! Burguer",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_4f89112f7850eebc8ba6813bba79b3d6.png",
+      "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773360610UTCC2026031300010_378_281f5ae1ccdd6f3c4b868ec05ee69ea1.jpeg",
+      "descricao": "um burguer simples",
+      "beneficio": "ganhe outro igual ou de menor valor.",
+      "bairros": [
+        "Sarandi"
+      ]
+    }
+  ],
+  "changed": [
+    {
+      "id": "1759",
+      "nome": "O'Sullivans Irish Pub",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_3a28a9c6d9f0760f5c8cdf0882670b03.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · São João",
+          "before": "Ter: 18:00 - 22:00\nQua: 18:00 - 22:00\nQui: 18:00 - 22:00\nSex: 18:00 - 22:00",
+          "after": "Ter: 20:00 - 23:00\nQua: 20:00 - 23:00\nQui: 20:00 - 23:00\nSex: 20:00 - 23:00"
+        }
+      ]
+    },
+    {
+      "id": "1760",
+      "nome": "Weiss British Pub",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_62efba55217d0b17e165ed145f8381d0.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · São João",
+          "before": "Ter: 19:00 - 22:00\nQua: 19:00 - 22:00\nQui: 19:00 - 22:00\nSex: 19:00 - 22:00",
+          "after": "Ter: 20:00 - 23:00\nQua: 20:00 - 23:00\nQui: 20:00 - 23:00\nSex: 20:00 - 23:00"
+        }
+      ]
+    }
+  ]
+}

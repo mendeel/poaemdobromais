@@ -122,7 +122,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1641",
     "endereco_id": "16446",
@@ -194,7 +194,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1732",
     "endereco_id": "18836",
@@ -218,7 +218,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1790",
     "endereco_id": "18932",
@@ -242,7 +242,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1795",
     "endereco_id": "25727",
@@ -266,7 +266,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1873",
     "endereco_id": "16252",
@@ -290,7 +290,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1902",
     "endereco_id": "21013",
@@ -314,7 +314,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1812",
     "endereco_id": "16425",
@@ -362,7 +362,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1847",
     "endereco_id": "3395",
@@ -386,7 +386,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1849",
     "endereco_id": "25315",
@@ -458,7 +458,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1855",
     "endereco_id": "16557",
@@ -482,7 +482,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1789",
     "endereco_id": "16516",
@@ -554,7 +554,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "2024",
     "endereco_id": "16002",
@@ -602,7 +602,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1858",
     "endereco_id": "14214",
@@ -746,10 +746,10 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1760",
-    "endereco_id": "27311",
+    "endereco_id": "27821",
     "descricao": "um Iscas com Gorgonzola e Brie",
     "tipo": "C",
     "site": null,
@@ -842,7 +842,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "4493",
     "endereco_id": "25353",
@@ -938,7 +938,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1633",
     "endereco_id": "17825",
@@ -1034,7 +1034,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1635",
     "endereco_id": "12573",
@@ -1058,7 +1058,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1636",
     "endereco_id": "16167",
@@ -1130,7 +1130,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1660",
     "endereco_id": "25722",
@@ -1202,7 +1202,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "4477",
     "endereco_id": "25726",
@@ -1250,7 +1250,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "2012",
     "endereco_id": "25323",
@@ -1346,7 +1346,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1681",
     "endereco_id": "17034",
@@ -1418,7 +1418,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1665",
     "endereco_id": "23100",
@@ -2018,7 +2018,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1712",
     "endereco_id": "16508",
@@ -2138,7 +2138,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1716",
     "endereco_id": "15182",
@@ -2258,7 +2258,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1713",
     "endereco_id": "15158",
@@ -2378,7 +2378,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1772",
     "endereco_id": "15235",
@@ -2426,7 +2426,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1827",
     "endereco_id": "17263",
@@ -2446,30 +2446,6 @@
     "longitude": -51.2214884,
     "end_lat": -30.0413172,
     "end_lng": -51.2214884
-  },
-  {
-    "disponivel": 1,
-    "distancia": 0,
-    "aberto": 1,
-    "favorito": 0,
-    "id": "1850",
-    "endereco_id": "15871",
-    "descricao": "um burguer simples",
-    "tipo": "C",
-    "site": null,
-    "extra_id": null,
-    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773360610UTCC2026031300010_378_281f5ae1ccdd6f3c4b868ec05ee69ea1.jpeg",
-    "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_4f89112f7850eebc8ba6813bba79b3d6.png",
-    "nome": "É! Burguer",
-    "cup_nome": "É! Burger",
-    "beneficio": "ganhe outro igual ou de menor valor.",
-    "cup_ordem_geral": 100,
-    "cup_ordem_categoria": 100,
-    "sub_categoria": "Hamburgueria",
-    "latitude": -30.0059284,
-    "longitude": -51.1353854,
-    "end_lat": -30.0059284,
-    "end_lng": -51.1353854
   },
   {
     "disponivel": 1,
@@ -2690,7 +2666,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2031",
     "endereco_id": "18890",
@@ -2786,7 +2762,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2036",
     "endereco_id": "3639",
@@ -2930,7 +2906,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2045",
     "endereco_id": "22895",
@@ -2954,7 +2930,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2046",
     "endereco_id": "15215",
@@ -2978,7 +2954,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2048",
     "endereco_id": "16359",
@@ -3050,7 +3026,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "2175",
     "endereco_id": "27353",
@@ -3314,7 +3290,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1731",
     "endereco_id": "17712",
@@ -3722,7 +3698,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1747",
     "endereco_id": "26351",
@@ -3842,10 +3818,10 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1759",
-    "endereco_id": "25910",
+    "endereco_id": "27825",
     "descricao": "um Iscas com Brie & Gouda",
     "tipo": "C",
     "site": null,
@@ -3914,7 +3890,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1745",
     "endereco_id": "22125",
@@ -4154,7 +4130,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1770",
     "endereco_id": "16201",
@@ -4538,7 +4514,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1787",
     "endereco_id": "16445",
@@ -4658,7 +4634,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1796",
     "endereco_id": "22134",
@@ -5018,7 +4994,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1809",
     "endereco_id": "22149",
@@ -5212,30 +5188,6 @@
     "distancia": 0,
     "aberto": 1,
     "favorito": 1,
-    "id": "1818",
-    "endereco_id": "22155",
-    "descricao": "um poke salmão",
-    "tipo": "C",
-    "site": null,
-    "extra_id": null,
-    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773358766UTCC2026031223026_378_1299d7acce956db8afc294010b477bb4.jpg",
-    "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_daaaaf7fd232b10de4443037b32f5e32.png",
-    "nome": "Saori",
-    "cup_nome": "Saori Sushi Lounge",
-    "beneficio": "ganhe outro igual.",
-    "cup_ordem_geral": 233,
-    "cup_ordem_categoria": 100,
-    "sub_categoria": "Orientais",
-    "latitude": -30.0507125,
-    "longitude": -51.22478,
-    "end_lat": -30.0507125,
-    "end_lng": -51.22478
-  },
-  {
-    "disponivel": 1,
-    "distancia": 0,
-    "aberto": 1,
-    "favorito": 1,
     "id": "1820",
     "endereco_id": "20378",
     "descricao": "um prato selecionado",
@@ -5378,7 +5330,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1823",
     "endereco_id": "22274",
@@ -5450,7 +5402,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1829",
     "endereco_id": "27476",
@@ -5498,7 +5450,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1833",
     "endereco_id": "3659",
@@ -5570,7 +5522,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1834",
     "endereco_id": "27641",
@@ -5666,7 +5618,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1843",
     "endereco_id": "15044",
@@ -6051,7 +6003,7 @@
     "disponivel": 1,
     "distancia": 0,
     "aberto": null,
-    "favorito": 1,
+    "favorito": 0,
     "id": "1890",
     "endereco_id": "15028",
     "descricao": "um espaguete selecionado",
@@ -6122,7 +6074,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1894",
     "endereco_id": "22177",
@@ -6146,7 +6098,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2013",
     "endereco_id": "16934",
@@ -6290,7 +6242,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1900",
     "endereco_id": "16867",
@@ -6530,7 +6482,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2019",
     "endereco_id": "17337",
@@ -6554,7 +6506,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2020",
     "endereco_id": "17070",
@@ -6626,7 +6578,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1781",
     "endereco_id": "26118",
@@ -6770,7 +6722,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1835",
     "endereco_id": "3403",
@@ -6794,7 +6746,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1771",
     "endereco_id": "21043",
@@ -7082,7 +7034,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1906",
     "endereco_id": "16102",
@@ -7179,7 +7131,7 @@
     "disponivel": 0,
     "distancia": 0,
     "aberto": 1,
-    "favorito": 1,
+    "favorito": 0,
     "id": "2049",
     "endereco_id": "15218",
     "descricao": "um prato selecionado",
@@ -7298,7 +7250,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1742",
     "endereco_id": "15138",
@@ -7347,7 +7299,7 @@
     "disponivel": 0,
     "distancia": 0,
     "aberto": null,
-    "favorito": 1,
+    "favorito": 0,
     "id": "1755",
     "endereco_id": "27021",
     "descricao": "um item da vitrine",
@@ -7395,7 +7347,7 @@
     "disponivel": 0,
     "distancia": 0,
     "aberto": 1,
-    "favorito": 1,
+    "favorito": 0,
     "id": "1793",
     "endereco_id": "26824",
     "descricao": "uma arepa",
@@ -7414,6 +7366,30 @@
     "longitude": -51.20857901,
     "end_lat": -30.02918275,
     "end_lng": -51.20857901
+  },
+  {
+    "disponivel": 0,
+    "distancia": 0,
+    "aberto": null,
+    "favorito": 1,
+    "id": "1818",
+    "endereco_id": "22155",
+    "descricao": "um poke salmão",
+    "tipo": "C",
+    "site": null,
+    "extra_id": null,
+    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773358766UTCC2026031223026_378_1299d7acce956db8afc294010b477bb4.jpg",
+    "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_daaaaf7fd232b10de4443037b32f5e32.png",
+    "nome": "Saori",
+    "cup_nome": "Saori Sushi Lounge",
+    "beneficio": "ganhe outro igual.",
+    "cup_ordem_geral": 233,
+    "cup_ordem_categoria": 100,
+    "sub_categoria": "Orientais",
+    "latitude": -30.0507125,
+    "longitude": -51.22478,
+    "end_lat": -30.0507125,
+    "end_lng": -51.22478
   },
   {
     "disponivel": 0,
