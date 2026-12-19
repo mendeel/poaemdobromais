@@ -74,7 +74,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1870",
     "endereco_id": "24090",
@@ -122,7 +122,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1641",
     "endereco_id": "16446",
@@ -218,7 +218,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1790",
     "endereco_id": "18932",
@@ -314,7 +314,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1812",
     "endereco_id": "16425",
@@ -410,7 +410,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2068",
     "endereco_id": "13814",
@@ -530,7 +530,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1897",
     "endereco_id": "21752",
@@ -602,7 +602,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1858",
     "endereco_id": "14214",
@@ -674,7 +674,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1659",
     "endereco_id": "12329",
@@ -722,7 +722,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2018",
     "endereco_id": "2913",
@@ -749,7 +749,7 @@
     "aberto": null,
     "favorito": 0,
     "id": "1760",
-    "endereco_id": "27821",
+    "endereco_id": "27844",
     "descricao": "um Iscas com Gorgonzola e Brie",
     "tipo": "C",
     "site": null,
@@ -890,10 +890,10 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1630",
-    "endereco_id": "27788",
+    "endereco_id": "27847",
     "descricao": "um entrecot La Chivi individual",
     "tipo": "C",
     "site": null,
@@ -938,7 +938,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1633",
     "endereco_id": "17825",
@@ -962,7 +962,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "4661",
     "endereco_id": "27075",
@@ -986,7 +986,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1634",
     "endereco_id": "27047",
@@ -1106,7 +1106,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1758",
     "endereco_id": "20856",
@@ -1154,7 +1154,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1874",
     "endereco_id": "21595",
@@ -1178,7 +1178,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1639",
     "endereco_id": "16107",
@@ -1202,7 +1202,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "4477",
     "endereco_id": "25726",
@@ -1250,7 +1250,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "2012",
     "endereco_id": "25323",
@@ -1325,7 +1325,7 @@
     "aberto": 1,
     "favorito": 0,
     "id": "1642",
-    "endereco_id": "20169",
+    "endereco_id": "27849",
     "descricao": "um combo brownie + mocaccino",
     "tipo": "C",
     "site": null,
@@ -1346,7 +1346,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1681",
     "endereco_id": "17034",
@@ -1514,7 +1514,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1667",
     "endereco_id": "17391",
@@ -1682,7 +1682,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "4643",
     "endereco_id": "26499",
@@ -1778,7 +1778,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1688",
     "endereco_id": "16921",
@@ -1802,7 +1802,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1689",
     "endereco_id": "15036",
@@ -1922,7 +1922,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1677",
     "endereco_id": "17275",
@@ -2018,7 +2018,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1712",
     "endereco_id": "16508",
@@ -2258,7 +2258,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1713",
     "endereco_id": "15158",
@@ -2330,7 +2330,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1640",
     "endereco_id": "22093",
@@ -2426,7 +2426,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1827",
     "endereco_id": "17263",
@@ -2474,7 +2474,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1854",
     "endereco_id": "27453",
@@ -2498,7 +2498,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1860",
     "endereco_id": "22098",
@@ -2546,7 +2546,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1905",
     "endereco_id": "2765",
@@ -2594,7 +2594,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2008",
     "endereco_id": "22520",
@@ -2714,7 +2714,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2033",
     "endereco_id": "3206",
@@ -2762,7 +2762,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2036",
     "endereco_id": "3639",
@@ -2786,7 +2786,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "2038",
     "endereco_id": "27209",
@@ -2810,7 +2810,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2039",
     "endereco_id": "22059",
@@ -2858,7 +2858,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2042",
     "endereco_id": "24359",
@@ -2882,7 +2882,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "2043",
     "endereco_id": "23625",
@@ -2906,7 +2906,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2045",
     "endereco_id": "22895",
@@ -2930,7 +2930,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2046",
     "endereco_id": "15215",
@@ -3027,30 +3027,6 @@
     "disponivel": 1,
     "distancia": 0,
     "aberto": null,
-    "favorito": 1,
-    "id": "2175",
-    "endereco_id": "27353",
-    "descricao": "um gelato médio",
-    "tipo": "C",
-    "site": null,
-    "extra_id": null,
-    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1774887777UTCC2026033016057_384_089052b2e9ad79d9077d92c6b2a781b7.jpeg",
-    "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/40d336f16717f96680b6eddddebcc16e.png",
-    "nome": "Gianluca Zaffari",
-    "cup_nome": "Gianluca Zaffari DC",
-    "beneficio": "ganhe outro igual.",
-    "cup_ordem_geral": 100,
-    "cup_ordem_categoria": 100,
-    "sub_categoria": "Sorveterias",
-    "latitude": -29.9961202,
-    "longitude": -51.20244,
-    "end_lat": -29.9961202,
-    "end_lng": -51.20244
-  },
-  {
-    "disponivel": 1,
-    "distancia": 0,
-    "aberto": 1,
     "favorito": 0,
     "id": "2176",
     "endereco_id": "22107",
@@ -3074,7 +3050,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "2182",
     "endereco_id": "16993",
@@ -3098,7 +3074,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2248",
     "endereco_id": "22110",
@@ -3218,7 +3194,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1726",
     "endereco_id": "27200",
@@ -3362,7 +3338,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1730",
     "endereco_id": "15146",
@@ -3410,7 +3386,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1647",
     "endereco_id": "19984",
@@ -3506,7 +3482,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1733",
     "endereco_id": "26346",
@@ -3534,15 +3510,15 @@
     "favorito": 1,
     "id": "1740",
     "endereco_id": "24011",
-    "descricao": "um produto",
+    "descricao": "um croissant tradicional",
     "tipo": "C",
     "site": null,
     "extra_id": null,
-    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773195664UTCC2026031102004_384_91b65469a2bc0bcc4f463047b849ba66.jpeg",
+    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773195664UTCC2026031102004_384_54bc17555ce611fb30f49d73bd0936fc.jpeg",
     "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_b5a362b7a6fa8a9653498264c53a85f9.png",
     "nome": "Croq D'or",
     "cup_nome": "Croq D'or",
-    "beneficio": "ganhe outro igual ou de menor valor.",
+    "beneficio": "ganhe outro igual.",
     "cup_ordem_geral": 121,
     "cup_ordem_categoria": 100,
     "sub_categoria": "Doces / Cafés, Padaria",
@@ -3554,7 +3530,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1734",
     "endereco_id": "16419",
@@ -3602,7 +3578,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1741",
     "endereco_id": "23445",
@@ -3698,7 +3674,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1747",
     "endereco_id": "26351",
@@ -3794,7 +3770,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1756",
     "endereco_id": "2499",
@@ -3821,7 +3797,7 @@
     "aberto": null,
     "favorito": 0,
     "id": "1759",
-    "endereco_id": "27825",
+    "endereco_id": "27846",
     "descricao": "um Iscas com Brie & Gouda",
     "tipo": "C",
     "site": null,
@@ -3842,7 +3818,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1727",
     "endereco_id": "27772",
@@ -3890,7 +3866,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1745",
     "endereco_id": "22125",
@@ -3914,7 +3890,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1666",
     "endereco_id": "26336",
@@ -4106,7 +4082,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1769",
     "endereco_id": "22129",
@@ -4130,7 +4106,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1770",
     "endereco_id": "16201",
@@ -4226,7 +4202,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1766",
     "endereco_id": "16356",
@@ -4298,7 +4274,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1779",
     "endereco_id": "3201",
@@ -4514,7 +4490,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1787",
     "endereco_id": "16445",
@@ -4706,7 +4682,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1788",
     "endereco_id": "24582",
@@ -4754,7 +4730,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1798",
     "endereco_id": "26105",
@@ -4922,7 +4898,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1806",
     "endereco_id": "26758",
@@ -4946,7 +4922,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1808",
     "endereco_id": "15197",
@@ -5090,7 +5066,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1814",
     "endereco_id": "2806",
@@ -5186,7 +5162,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1820",
     "endereco_id": "20378",
@@ -5258,7 +5234,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1810",
     "endereco_id": "27393",
@@ -5282,7 +5258,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1886",
     "endereco_id": "21758",
@@ -5306,7 +5282,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1825",
     "endereco_id": "25828",
@@ -5378,7 +5354,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1828",
     "endereco_id": "17621",
@@ -5618,7 +5594,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1843",
     "endereco_id": "15044",
@@ -5666,7 +5642,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1845",
     "endereco_id": "18903",
@@ -5738,7 +5714,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1859",
     "endereco_id": "14878",
@@ -5762,7 +5738,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1865",
     "endereco_id": "22171",
@@ -5882,7 +5858,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1878",
     "endereco_id": "15977",
@@ -5906,7 +5882,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1879",
     "endereco_id": "21045",
@@ -5930,7 +5906,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1883",
     "endereco_id": "16439",
@@ -5954,7 +5930,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1876",
     "endereco_id": "3653",
@@ -5978,7 +5954,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1880",
     "endereco_id": "27320",
@@ -6074,7 +6050,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1894",
     "endereco_id": "22177",
@@ -6098,7 +6074,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2013",
     "endereco_id": "16934",
@@ -6146,7 +6122,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1887",
     "endereco_id": "18082",
@@ -6338,7 +6314,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2007",
     "endereco_id": "26328",
@@ -6410,7 +6386,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2017",
     "endereco_id": "15234",
@@ -6458,7 +6434,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2022",
     "endereco_id": "15987",
@@ -6482,7 +6458,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2019",
     "endereco_id": "17337",
@@ -6506,7 +6482,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2020",
     "endereco_id": "17070",
@@ -6530,7 +6506,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1661",
     "endereco_id": "27573",
@@ -6554,7 +6530,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1729",
     "endereco_id": "19055",
@@ -6674,7 +6650,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2027",
     "endereco_id": "16428",
@@ -6698,7 +6674,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1805",
     "endereco_id": "25317",
@@ -6746,7 +6722,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1771",
     "endereco_id": "21043",
@@ -6794,7 +6770,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1644",
     "endereco_id": "16122",
@@ -7154,7 +7130,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2050",
     "endereco_id": "27162",
@@ -7179,6 +7155,30 @@
     "disponivel": 0,
     "distancia": 0,
     "aberto": 1,
+    "favorito": 1,
+    "id": "2175",
+    "endereco_id": "27353",
+    "descricao": "um gelato médio",
+    "tipo": "C",
+    "site": null,
+    "extra_id": null,
+    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1774887777UTCC2026033016057_384_089052b2e9ad79d9077d92c6b2a781b7.jpeg",
+    "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/40d336f16717f96680b6eddddebcc16e.png",
+    "nome": "Gianluca Zaffari",
+    "cup_nome": "Gianluca Zaffari DC",
+    "beneficio": "ganhe outro igual.",
+    "cup_ordem_geral": 100,
+    "cup_ordem_categoria": 100,
+    "sub_categoria": "Sorveterias",
+    "latitude": -29.9961202,
+    "longitude": -51.20244,
+    "end_lat": -29.9961202,
+    "end_lng": -51.20244
+  },
+  {
+    "disponivel": 0,
+    "distancia": 0,
+    "aberto": null,
     "favorito": 1,
     "id": "1735",
     "endereco_id": "26368",
@@ -7227,30 +7227,6 @@
     "disponivel": 0,
     "distancia": 0,
     "aberto": null,
-    "favorito": 0,
-    "id": "1690",
-    "endereco_id": "22456",
-    "descricao": "um experiência Le Pain café da manhã",
-    "tipo": "C",
-    "site": null,
-    "extra_id": null,
-    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773090032UTCC2026030921032_384_06083af2205ded6f4312f2c4da0882bf.jpg",
-    "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_06f07ea8aee3f4848f48ce13f3b1a043.png",
-    "nome": "Le Pain & Croissant",
-    "cup_nome": "Le Pain & Croissant",
-    "beneficio": "ganhe outro igual ou de menor valor.",
-    "cup_ordem_geral": 130,
-    "cup_ordem_categoria": 100,
-    "sub_categoria": "Padaria",
-    "latitude": -30.035782,
-    "longitude": -51.2086368,
-    "end_lat": -30.035782,
-    "end_lng": -51.2086368
-  },
-  {
-    "disponivel": 0,
-    "distancia": 0,
-    "aberto": null,
     "favorito": 1,
     "id": "1742",
     "endereco_id": "15138",
@@ -7274,7 +7250,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1763",
     "endereco_id": "26842",
@@ -7322,7 +7298,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1749",
     "endereco_id": "24220",
@@ -7370,7 +7346,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1818",
     "endereco_id": "22155",
@@ -7394,7 +7370,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1867",
     "endereco_id": "12596",
@@ -7442,7 +7418,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 1,
     "id": "1846",
     "endereco_id": "26843",
@@ -7466,7 +7442,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1881",
     "endereco_id": "18312",

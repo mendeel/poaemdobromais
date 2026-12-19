@@ -1,0 +1,117 @@
+{
+  "id": "2026-12-19T1817",
+  "from": "2026-12-18T18:58-03:00",
+  "to": "2026-12-19T18:17-03:00",
+  "added": [],
+  "removed": [
+    {
+      "id": "1690",
+      "nome": "Le Pain & Croissant",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_06f07ea8aee3f4848f48ce13f3b1a043.png",
+      "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773090032UTCC2026030921032_384_06083af2205ded6f4312f2c4da0882bf.jpg",
+      "descricao": "um experiência Le Pain café da manhã",
+      "beneficio": "ganhe outro igual ou de menor valor.",
+      "bairros": [
+        "Bom Fim"
+      ]
+    }
+  ],
+  "changed": [
+    {
+      "id": "1642",
+      "nome": "Chocolate Lugano",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_38f2a204e0d8379191dda443139c2192.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Floresta",
+          "before": "Seg: 09:30 - 19:00\nTer: 09:30 - 19:00\nQua: 09:30 - 19:00\nQui: 09:30 - 19:00\nSex: 09:30 - 19:00\nSáb: 09:30 - 19:00\nDom: 10:00 - 16:00",
+          "after": "Seg: 11:00 - 19:30\nTer: 11:00 - 19:30\nQua: 11:00 - 19:30\nQui: 11:00 - 19:30\nSex: 11:00 - 19:30\nSáb: 10:00 - 18:30\nDom: 10:00 - 18:30"
+        }
+      ]
+    },
+    {
+      "id": "1740",
+      "nome": "Croq D'or",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_b5a362b7a6fa8a9653498264c53a85f9.png",
+      "changes": [
+        {
+          "field": "descricao",
+          "label": "Prato",
+          "before": "um produto",
+          "after": "um croissant tradicional"
+        },
+        {
+          "field": "beneficio",
+          "label": "Benefício",
+          "before": "ganhe outro igual ou de menor valor.",
+          "after": "ganhe outro igual."
+        },
+        {
+          "field": "regra",
+          "label": "Regra",
+          "before": "- O desconto é sempre sobre o segundo produto igual ou de menor valor.\n- Válido para todos os produtos da loja.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem.",
+          "after": "- O desconto é sempre sobre o segundo croissant tradicional igual.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem."
+        },
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773195664UTCC2026031102004_384_91b65469a2bc0bcc4f463047b849ba66.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773195664UTCC2026031102004_384_54bc17555ce611fb30f49d73bd0936fc.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "1630",
+      "nome": "La Chiviteria Restaurante",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/7a8274c7dab7e1c298325d9fa16f53ab.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Vila Ipiranga",
+          "before": "Seg: 17:30 - 22:00\nTer: 17:30 - 22:00\nQua: 17:30 - 22:00\nQui: 17:30 - 22:00\nSex: 12:00 - 16:30, 18:40 - 22:00",
+          "after": "Seg: 12:00 - 15:30, 17:30 - 22:00\nTer: 12:00 - 15:30, 17:30 - 22:00\nQua: 12:00 - 15:30, 17:30 - 22:00\nQui: 12:00 - 15:30, 17:30 - 22:00\nSex: 12:00 - 15:30, 17:30 - 22:00"
+        }
+      ]
+    },
+    {
+      "id": "1664",
+      "nome": "Maitê Caino Doceria",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_ad57d6b4e3feacfcffa1dc283e03b823.png",
+      "changes": [
+        {
+          "field": "regra",
+          "label": "Regra",
+          "before": "- O desconto é sempre sobre o segundo item da vitrine igual ou de menor valor.\n- Não é válido para: bolos grandes, morango cravejado, divino pote Kinders e espetinho de morango.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem.",
+          "after": "- O desconto é sempre sobre o segundo item da vitrine igual ou de menor valor.\n- Não é válido para: produtos de Natal, bolos grandes, morango cravejado, divino pote Kinders e espetinho de morango.\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem."
+        }
+      ]
+    },
+    {
+      "id": "1759",
+      "nome": "O'Sullivans Irish Pub",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_3a28a9c6d9f0760f5c8cdf0882670b03.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · São João",
+          "before": "Sáb: Fechado",
+          "after": "Sáb: 20:00 - 23:00"
+        }
+      ]
+    },
+    {
+      "id": "1760",
+      "nome": "Weiss British Pub",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_62efba55217d0b17e165ed145f8381d0.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · São João",
+          "before": "Sáb: Fechado",
+          "after": "Sáb: 20:00 - 23:00"
+        }
+      ]
+    }
+  ]
+}
