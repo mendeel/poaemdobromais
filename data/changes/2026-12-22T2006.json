@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-22T2006",
+  "from": "2026-12-19T18:17-03:00",
+  "to": "2026-12-22T20:06-03:00",
+  "added": [],
+  "removed": [
+    {
+      "id": "1899",
+      "nome": "TANGA Tacos y Más",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_8a637e4a91cf44c279b699812428a4db.png",
+      "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773427925UTCC2026031318005_384_9a4cacfb0947983f90a92a0d8a95f163.jpg",
+      "descricao": "uma sequência de nachos, tacos e quesadillas",
+      "beneficio": "ganhe outro igual ou de menor valor.",
+      "bairros": [
+        "Auxiliadora"
+      ]
+    }
+  ],
+  "changed": [
+    {
+      "id": "1820",
+      "nome": "Kampeki Sushi",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_7284d8b271d13a30614a055beed0583b.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · São João",
+          "before": "Seg: Fechado\nTer: 11:00 - 14:00, 18:00 - 23:00\nQua: 11:00 - 14:00, 18:00 - 23:00\nQui: 11:00 - 14:00, 18:00 - 23:00\nSex: 11:00 - 14:00, 18:00 - 23:00\nSáb: 11:00 - 14:00\nDom: 18:00 - 23:00",
+          "after": "Seg: 19:30 - 23:30\nTer: 19:30 - 23:30\nQua: 19:30 - 23:30\nQui: 22:00 - 00:00\nSex: 22:00 - 00:00\nSáb: Fechado\nDom: Fechado"
+        }
+      ]
+    },
+    {
+      "id": "1765",
+      "nome": "Rancho 141",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_dc9d7964885047477b7d7af2fe8d42dc.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Moinhos de Vento",
+          "before": "Ter: 12:00 - 15:00, 18:00 - 23:00",
+          "after": "Ter: Fechado"
+        }
+      ]
+    }
+  ]
+}
