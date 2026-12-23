@@ -386,7 +386,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1849",
     "endereco_id": "25315",
@@ -506,7 +506,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "4663",
     "endereco_id": "27659",
@@ -746,7 +746,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1760",
     "endereco_id": "27844",
@@ -866,7 +866,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2040",
     "endereco_id": "22073",
@@ -914,7 +914,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1632",
     "endereco_id": "22075",
@@ -1346,7 +1346,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1681",
     "endereco_id": "17034",
@@ -1682,7 +1682,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "4643",
     "endereco_id": "26499",
@@ -2066,7 +2066,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1706",
     "endereco_id": "21399",
@@ -2162,7 +2162,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1718",
     "endereco_id": "24903",
@@ -2282,7 +2282,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1722",
     "endereco_id": "16000",
@@ -2402,7 +2402,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1783",
     "endereco_id": "22095",
@@ -2594,7 +2594,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2008",
     "endereco_id": "22520",
@@ -3266,7 +3266,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1731",
     "endereco_id": "17712",
@@ -3794,7 +3794,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "1759",
     "endereco_id": "27846",
@@ -3818,7 +3818,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1727",
     "endereco_id": "27772",
@@ -4082,7 +4082,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1769",
     "endereco_id": "22129",
@@ -4106,7 +4106,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1770",
     "endereco_id": "16201",
@@ -4178,7 +4178,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1765",
     "endereco_id": "27895",
@@ -4298,7 +4298,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1780",
     "endereco_id": "21745",
@@ -4346,7 +4346,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2009",
     "endereco_id": "22778",
@@ -4442,7 +4442,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2015",
     "endereco_id": "22132",
@@ -4538,7 +4538,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1807",
     "endereco_id": "2440",
@@ -4586,7 +4586,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1737",
     "endereco_id": "25920",
@@ -4658,7 +4658,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1775",
     "endereco_id": "22136",
@@ -5114,7 +5114,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1816",
     "endereco_id": "15994",
@@ -5330,7 +5330,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1819",
     "endereco_id": "15030",
@@ -5378,7 +5378,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1829",
     "endereco_id": "27476",
@@ -5426,7 +5426,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1833",
     "endereco_id": "3659",
@@ -5570,7 +5570,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1842",
     "endereco_id": "26113",
@@ -5738,7 +5738,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1865",
     "endereco_id": "22171",
@@ -5954,7 +5954,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1880",
     "endereco_id": "27320",
@@ -6026,7 +6026,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "1893",
     "endereco_id": "22175",
@@ -6314,7 +6314,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2007",
     "endereco_id": "26328",
@@ -6362,7 +6362,7 @@
   {
     "disponivel": 1,
     "distancia": 0,
-    "aberto": 1,
+    "aberto": null,
     "favorito": 0,
     "id": "2014",
     "endereco_id": "16541",
@@ -6586,7 +6586,7 @@
     "tipo": "C",
     "site": null,
     "extra_id": null,
-    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773841839UTCC2026031813039_384_80eb3283cd038c2d08f4fe305e09d277.jpeg",
+    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773841839UTCC2026031813039_384_efe91a63cfc1db62d1766b144ef9f6fb.jpeg",
     "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/9b37f8fd03c4e0db61262a614c1bcfeb.png",
     "nome": "Salvador Pontal",
     "cup_nome": "Salvador Pontal",
@@ -6706,7 +6706,7 @@
     "tipo": "C",
     "site": null,
     "extra_id": null,
-    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773354702UTCC2026031222042_384_47386e4b9530481118fd733ea28e4bc0.jpg",
+    "image": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773354702UTCC2026031222042_384_a66503d070e484e57a49678703fa6c4b.jpeg",
     "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_8e7eef78b47394a0c4cdc01a88c23172.png",
     "nome": "Salvador Carlos Gomes",
     "cup_nome": "Salvador Carlos Gomes",
@@ -7058,7 +7058,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 0,
     "id": "2047",
     "endereco_id": "24357",
@@ -7226,7 +7226,7 @@
   {
     "disponivel": 0,
     "distancia": 0,
-    "aberto": null,
+    "aberto": 1,
     "favorito": 1,
     "id": "1763",
     "endereco_id": "26842",

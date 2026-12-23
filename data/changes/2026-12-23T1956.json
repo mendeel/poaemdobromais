@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-23T1956",
+  "from": "2026-12-22T20:06-03:00",
+  "to": "2026-12-23T19:56-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1771",
+      "nome": "Salvador Carlos Gomes",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_8e7eef78b47394a0c4cdc01a88c23172.png",
+      "changes": [
+        {
+          "field": "regra",
+          "label": "Regra",
+          "before": "- O desconto é sempre sobre o segundo prato selecionado, igual ou de menor valor.\n- Válido para: Cupim & Batata Doce Laranja ; Linguine com cogumelos; Nhoque siciliano; Frango grelhado; Frango & fonduta de queijos; Arroz carne de panela; Nhoque zucca; Entrecot com cogumelos;\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem.",
+          "after": "- O desconto é sempre sobre o segundo prato selecionado, igual ou de menor valor.\n- Válido para: Cupim e batata doce laranja; Linguine com cogumelos; Nhoque siciliano; Frango grelhado; Frango e fonduta de queijos; Arroz carne de panela; Nhoque zucca; Entrecot com cogumelos; Kombat Burguer\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem."
+        },
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773354702UTCC2026031222042_384_47386e4b9530481118fd733ea28e4bc0.jpg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773354702UTCC2026031222042_384_a66503d070e484e57a49678703fa6c4b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "2066",
+      "nome": "Salvador Pontal",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/9b37f8fd03c4e0db61262a614c1bcfeb.png",
+      "changes": [
+        {
+          "field": "regra",
+          "label": "Regra",
+          "before": "- O desconto é sempre sobre o segundo prato selecionado, igual ou de menor valor.\n- Válido para: Cupim & Batata Doce Laranja ; Linguine com cogumelos; Nhoque siciliano; Frango grelhado; Frango & fonduta de queijos; Arroz carne de panela; Nhoque zucca; Entrecot com cogumelos;\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem.",
+          "after": "- O desconto é sempre sobre o segundo prato selecionado, igual ou de menor valor.\n- Válido para: Cupim e batata doce laranja; Linguine com cogumelos; Nhoque siciliano; Frango grelhado; Frango e fonduta de queijos; Arroz carne de panela; Nhoque zucca; Entrecot com cogumelos; Kombat Burguer;\n\n- Válido para consumo no local.\n- Não é válido para opção de delivery ou viagem."
+        },
+        {
+          "field": "image",
+          "label": "Foto",
+          "before": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773841839UTCC2026031813039_384_80eb3283cd038c2d08f4fe305e09d277.jpeg",
+          "after": "https://cdn.brasilemdobro.com.br/poa/cupom/peq0_CUPOM_1773841839UTCC2026031813039_384_efe91a63cfc1db62d1766b144ef9f6fb.jpeg"
+        }
+      ]
+    }
+  ]
+}
