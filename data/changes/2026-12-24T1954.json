@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-24T1954",
+  "from": "2026-12-23T19:56-03:00",
+  "to": "2026-12-24T19:54-03:00",
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "1742",
+      "nome": "República La Boca",
+      "logo": "https://cdn.brasilemdobro.com.br/poa/restaurante/LOGO_fb70eb242f35ad3db7f32f3e1dd0c3a8.png",
+      "changes": [
+        {
+          "field": "horario",
+          "label": "Horário · Petrópolis",
+          "before": "Ter: 19:00 - 22:30",
+          "after": "Ter: Fechado"
+        }
+      ]
+    }
+  ]
+}
